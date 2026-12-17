@@ -1,0 +1,38 @@
+name: SimpleEconomyBuyer
+version: 1.3
+main: com.example.economy.SimpleEconomyBuyer
+api-version: '1.21'
+depend: [Vault]
+softdepend: [MobCoins, PlaceholderAPI]
+loadbefore:
+  - AuctionHouse
+  - AuctionHousePlus
+  - zAuctionHouse
+  - FunAuction
+  - SkyAuction
+  - AH
+
+commands:
+  bal:
+    description: Баланс валюты и монет Asur
+    usage: /bal
+  b:
+    description: Открыть скупщика
+    usage: /b [sell|top]
+  blevel:
+    description: Уровень скупщика
+    usage: /blevel
+  coins:
+    description: Управление монетами Asur
+    usage: /coins [deposit|withdraw|convert|pay]
+  asur:
+    description: Админ-управление монетами Asur
+    usage: /asur <give|take|set|bal|pay> <игрок> [сумма]
+  eco:
+    description: Админ-управление валютой Vault
+    usage: /eco <give|take|set|bal> <игрок> [сумма]
+    permission: simpleeconomy.admin
+
+permissions:
+  simpleeconomy.admin:
+    default: op
